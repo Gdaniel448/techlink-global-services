@@ -1137,3 +1137,77 @@ gap:25px;
 text-align:center;
 
 }
+
+/* ===========================
+PROJECTS
+=========================== */
+
+.projects{
+
+    padding:100px 0;
+
+    background:white;
+
+}
+
+.project-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+}
+
+.project-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.project-card img{
+
+    height:230px;
+
+    object-fit:cover;
+
+}
+
+.project-content{
+
+    padding:30px;
+
+}
+
+.project-content h3{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.project-content p{
+
+    color:var(--gray);
+
+    margin-bottom:25px;
+
+    line-height:1.7;
+
+}
